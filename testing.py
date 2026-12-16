@@ -185,7 +185,6 @@ def approach(value, target, max_delta):
         return min(value + max_delta, target)
     return max(value - max_delta, target)
 
-
 class KeyboardController:
     def __init__(self):
         self.throttle = self.brake = self.steer = 0.0
