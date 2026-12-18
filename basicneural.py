@@ -84,4 +84,4 @@ for epoch in range(25000):
         print(epoch, total_cost / len(training_data))
 
 
-print(forward(np.array([0,0]), weights, biases)[1])
+print(forward(np.array([1,1]), weights, biases)[1])
